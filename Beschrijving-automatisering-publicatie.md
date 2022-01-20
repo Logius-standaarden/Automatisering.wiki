@@ -1,6 +1,6 @@
 Welcome to the Automatisering wiki!
 
-@@@ hier kunnen we beschrijven hoe we omgaan met:
+> hier kunnen we beschrijven hoe we omgaan met:
 * branches
 * commits
 * pull requests
